@@ -53,3 +53,7 @@ print(redfun)
 list4=[(1,2),(3,1),(5,0),(2,4)]
 list4.sort(key=lambda x:x[1])
 print(list4)
+# sort a list of dictionaries based on age
+list5=[{'name':'varun','age':24},{'name':'teja','age':22},{'name':'mahesh','age':25}]
+list5.sort(key=lambda x:x['age'])
+print(list5)
